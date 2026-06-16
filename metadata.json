@@ -1,0 +1,6 @@
+{
+  "name": "Không gian Văn hóa Hồ Chí Minh",
+  "description": "Website Không gian Văn hóa Hồ Chí Minh - Hệ thống lưu hành học thuật, tài liệu chuyên khảo, cuộc thi trực tuyến tương tác, xếp hạng và quản lý tài nguyên chuyên nghiệp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
